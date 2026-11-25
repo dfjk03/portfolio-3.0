@@ -37,7 +37,7 @@ function NavBar() {
         </Navbar.Brand>
         <Navbar.Toggle
           aria-controls="responsive-navbar-nav"
-          aria-label="Menu de navigation"
+          label="Menu de navigation"
         >
           <span></span>
           <span></span>
