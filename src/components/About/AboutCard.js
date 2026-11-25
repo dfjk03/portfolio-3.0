@@ -8,16 +8,21 @@ function AboutCard() {
       <Card.Body>
         <blockquote className="blockquote mb-0">
           <p style={{ textAlign: "justify" }}>
-            Chez <span className="blue">Conforama</span>, je suis l’offre web de 13 catégories de sièges. Je compare les références, échange avec les fournisseurs et propose ma sélection à ma tutrice.
-            <br /><br />
-            À SKEMA, je préside le Motor Sport Club, où je coordonne 15 personnes et suis 14 partenariats.
+            Je suis passionnée par le <span className="blue">marketing </span>et actuellement alternante <span className="blue"> responsable audiovisuel et communication </span> chez <span className="blue">Patrowl</span>
+            , startup dans le domaine de la cybersécurité.
+            <br />
+            Pour mon <span className="blue">master à Skema </span>
+            je cherche une alternance <span className="blue">3 semaines / 1 semaine en management</span> pour septembre 2025.
+            <br />
+            <br />
+            J'ai des compétences en :
           </p>
           <ul>
             <li className="about-activity">
-              <IoIosCheckmark /> Veille concurrentielle et analyse de gamme
+              <IoIosCheckmark /> Communication digitale
             </li>
             <li className="about-activity">
-              <IoIosCheckmark /> Fiches produit et merchandising digital
+              <IoIosCheckmark /> Création de contenu
             </li>
             <li className="about-activity">
               <IoIosCheckmark /> Gestion de projet et d'équipe

@@ -37,9 +37,64 @@ function Home2() {
               à 14 ans.
               <br/>
               <br/>
-              Chez <b className="blue">Patrowl</b>, j’ai appris à présenter une offre technique en travaillant sur le site vitrine et les supports commerciaux.
-              <br /><br />
-              Aujourd’hui, je prépare mon master à <b className="blue">SKEMA</b>. Chez <b className="blue">Conforama</b>, je sélectionne les canapés, fauteuils et banquettes proposés en exclusivité web.
+              De fil en aiguille, j'ai découvert le 
+              <i>
+                <b className="blue"> marketing digitale </b>
+              </i>
+              et le 
+              <i>
+                <b className="blue"> développement web</b>
+              </i>
+              .
+              <br/>
+              <br/>
+              J'ai donc tout naturellement choisi d'être
+              <i>
+                <b className="blue"> responsable audiovisuel et communication </b>
+              </i>
+              chez Patrowl pour mes 
+              <i>
+                <b className="blue"> 3 années d'alternance </b>
+              </i>
+              en BUT Techniques de Commercialisation à l'IUT de Paris.
+              <br />
+              <br />
+              Puis, à force d'aller dans des festivals de
+              <i>
+                <b className="blue"> musique</b>, 
+              </i>
+              <> </>d'
+              <i>
+                <b className="blue">organiser </b>
+              </i>
+              des événements et de
+              <i>
+                <b className="blue"> manager </b>
+              </i>
+              des équipes et des projets, j'ai voulu m'orienter en 
+              <i>
+                <b className="blue"> management </b>
+              </i>
+              de préférence dans l'
+              <i>
+                <b className="blue">événementiel</b>
+              </i>
+              .
+              <br />
+              <br />
+              C'est pourquoi je chercher une
+              <i>
+                <b className="blue"> alternance </b>
+              </i>
+              dans ce sens, pour mon master à
+              <i>
+                <b className="blue"> Skema Business School </b>
+              </i>
+              pour la rentrée 2025.
+              <br />
+              <br />
+              <br />
+              <br />
             </p>
           </Col>
           
@@ -48,7 +103,7 @@ function Home2() {
           <Col md={12} className="home-about-social">
             <h1>Contact</h1>
             <p>
-              Je recherche un <span className="blue">CDI en gestion de produit dès septembre 2027</span>, en Île-de-France ou à l’international.
+              Je serai <span className="blue">ravie d'échanger </span> avec vous
             </p>
             <ul className="home-about-social-links">
               <li className="social-icons">

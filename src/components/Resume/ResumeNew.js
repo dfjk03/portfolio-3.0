@@ -2,7 +2,7 @@ import React from "react";
 import { Container, Button } from "react-bootstrap";
 import { AiOutlineDownload } from "react-icons/ai";
 import Particle from "../Particle";
-const pdf = "./media/Celine-Ly-CV.pdf";
+import pdf from "../../Assets/CV_Celine_LY.pdf";
 
 export default function Resume() {
   return (

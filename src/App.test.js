@@ -1,6 +1,6 @@
 import React from "react";
 import { fireEvent, render, screen } from "@testing-library/react";
-import { Configurator, ProductQuiz } from "./components/Projects/ProductTools";
+import { Configurator, ProductQuiz } from "./App";
 
 test("choisit une composition avec méridienne", () => {
   render(<Configurator />);
