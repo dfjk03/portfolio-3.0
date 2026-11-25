@@ -10,13 +10,16 @@ function Github() {
       <br />
       <span style={{ fontSize: "0.7em", color: "white" }}> (le nouveau est sur un CMS)</span>
       </h3>
-      <GitHubCalendar
+      <div className="contributions-calendar">
+        <GitHubCalendar
         username="dfjk03"
         blockSize={15}
         blockMargin={5}
         color="#77B5FE"
         fontSize={16}
-      />
+        />
+      </div>
+      <a href="https://github.com/dfjk03">Voir mes contributions sur GitHub</a>
     </Row>
   );
 }

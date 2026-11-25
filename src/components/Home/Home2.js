@@ -1,6 +1,7 @@
 import React from "react";
 import { Container, Row, Col } from "react-bootstrap";
 import myImg from "../../Assets/pdp.png";
+import contactCard from "../../Assets/Celine_Ly.vcard";
 import Tilt from "react-parallax-tilt";
 import {
   AiFillLinkedin,
@@ -15,7 +16,7 @@ function Home2() {
       <Container>
         <Row>
         <h1 style={{ fontSize: "2.6em"}} className="blue">
-              Qui suis-je ?<span className="blue"></span>
+              Qui suis-je ?
             </h1>
         <Col md={4} className="myAvtar">
             <Tilt>
@@ -107,6 +108,7 @@ function Home2() {
             <ul className="home-about-social-links">
               <li className="social-icons">
                 <a
+                  aria-label="LinkedIn"
                   href="https://www.linkedin.com/in/celine-ly1/"
                   target="_blank"
                   rel="noreferrer"
@@ -117,6 +119,7 @@ function Home2() {
               </li>
               <li className="social-icons">
                 <a
+                  aria-label="Envoyer un e-mail"
                   href="mailto:cln3ly@gmail.com"
                   target="_blank"
                   rel="noreferrer"
@@ -127,6 +130,7 @@ function Home2() {
               </li>
               <li className="social-icons">
                 <a
+                  aria-label="Téléphoner"
                   href="tel:+33753458370"
                   target="_blank"
                   rel="noreferrer"
@@ -137,8 +141,9 @@ function Home2() {
               </li>
               <li className="social-icons">
                 <a
-                  href="../../Asset/Celine_Ly.vcard"
-                  target="_blank"
+                  aria-label="Télécharger ma fiche contact"
+                  href={contactCard}
+                  download="Celine_Ly.vcf"
                   rel="noreferrer"
                   className="icon-colour home-social-icons"
                 >

@@ -16,7 +16,8 @@ function AboutCard() {
             <br />
             <br />
             J'ai des compétences en :
-            <ul>
+          </p>
+          <ul>
             <li className="about-activity">
               <IoIosCheckmark /> Communication digitale
             </li>
@@ -27,7 +28,7 @@ function AboutCard() {
               <IoIosCheckmark /> Gestion de projet et d'équipe
             </li>
           </ul>
-            <br />
+          <p>
             Ma devise est : <span className="blue">"Memento audere semper"</span>
           </p>
         </blockquote>
