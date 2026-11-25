@@ -24,7 +24,7 @@ function Home() {
                 Je suis
                 <strong className="main-name"> Céline Ly</strong>,
                 <br></br>
-                votre future alternante
+                cheffe de produit junior
               </h1>
 
               <div className="typewriter-line">

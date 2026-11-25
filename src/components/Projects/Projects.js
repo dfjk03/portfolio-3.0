@@ -1,5 +1,6 @@
 import React from "react";
 import { Container, Row, Col } from "react-bootstrap";
+import ProductCases from "./ProductCases";
 import ProjectCard from "./ProjectCards";
 import Particle from "../Particle";
 import art from "../../Assets/Projects/art.png";
@@ -25,6 +26,7 @@ function Projects() {
         <p style={{ color: "white" }}>
           Petite sélection de mes derniers projets.
         </p>
+        <ProductCases />
         <Row style={{ justifyContent: "center", paddingBottom: "10px" }}>
           <Col md={4} className="project-card">
             <ProjectCard
